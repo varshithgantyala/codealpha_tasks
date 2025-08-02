@@ -416,3 +416,7 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+iris_flower_classification/Iris.csv:Zone.Identifier=iris_flower_classification.Iris.csv
+# Ignore the Zone.Identifier file that is created when downloading files from the internet
+# This file contains metadata about the file's origin and is not needed for the project             
