@@ -16,8 +16,8 @@ The CodeAlpha internship program provided an invaluable hands-on experience, all
 
 The repository is organized by task. Each folder contains a complete project with:
 
-* 📝 **Jupyter Notebook (`.ipynb`):** The core file with all the code, analysis, and explanations.
-* 📊 **Datasets:** The data used for the specific task.
+* 📝 **Jupyter Notebook (`.py`):** The core file with all the code, analysis, and explanations.
+* 📊 **Datasets:** The data in `.csv` file used for the each specific task.
 * 📄 **`README.md`:** A dedicated file within each folder explaining the task's objective and my approach.
 
 ---
@@ -26,10 +26,10 @@ The repository is organized by task. Each folder contains a complete project wit
 
 | Task # | Project Title                | Description                                         |
 | :----: | ---------------------------- | --------------------------------------------------- |
-|   01   | **[Task 1 Title]** | [Briefly describe the project and key skills used.] |
-|   02   | **[Task 2 Title]** | [Briefly describe the project and key skills used.] |
-|   03   | **[Task 3 Title]** | [Briefly describe the project and key skills used.] |
-
+|   01   | **Iris flower classification** | Developed a machine learning model to classify Iris flower species based on sepal and petal measurements. Key skills include Exploratory Data Analysis (EDA), data visualization using Matplotlib/Seaborn, and implementing classification algorithms like Logistic Regression or K-Nearest Neighbors (KNN) with Scikit-learn. The project involved model training, testing, and performance evaluation using metrics like accuracy and a confusion matrix. |
+|   02   | **Unemployment analysis** | Conducted an in-depth Exploratory Data Analysis (EDA) of unemployment data. The project focused on using Python libraries like Pandas for data wrangling and Matplotlib/Seaborn for creating insightful visualizations to uncover trends, regional disparities, and the impact of various factors over time. Key skills include time-series analysis, data visualization, and statistical interpretation. |
+|   03   | **Car price prediction** | Built a regression model to predict the price of used cars based on features like brand, model, year, and mileage. This project involved extensive feature engineering and data preprocessing, including handling categorical variables. Implemented and evaluated various regression algorithms such as Linear Regression and Random Forest using Scikit-learn. Model performance was measured with metrics like Mean Absolute Error (MAE) and R-squared (R2). |
+|   04   | **Sales prediction**  |    Developed a time-series forecasting model to predict future sales for a business. The project involved analyzing historical sales data to identify trends and seasonality. Key skills include feature engineering with time-based variables, implementing machine learning regression models (e.g., XGBoost, Random Forest), and evaluating forecast accuracy using metrics like Root Mean Squared Error (RMSE).
 ---
 
 ## Acknowledgment
